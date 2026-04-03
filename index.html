@@ -2,15 +2,28 @@
 <html lang="ko">
   <head>
     <meta charset="utf-8" />
-    <meta http-equiv="refresh" content="0; url=public/treemap.html" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>MY ADOBE FILE DISTRIBUTION</title>
-    <script>
-      location.replace(
-        new URL("public/treemap.html", window.location.href).href
-      );
-    </script>
+    <link rel="stylesheet" href="./treemap.css" />
   </head>
-  <body style="background:#000;color:#b8c0cc;font-family:system-ui,sans-serif;padding:2rem">
-    <p>트리맵으로 이동 중… <a href="public/treemap.html" style="color:#7eb8ff">public/treemap.html</a></p>
+  <body>
+    <header class="tm-top">
+      <div class="tm-top-inner">
+        <div class="tm-titles">
+          <h1 id="tmTitle" class="tm-h1">MY ADOBE FILE DISTRIBUTION</h1>
+          <p id="tmSub" class="tm-sub"></p>
+        </div>
+        <div id="tmLegend" class="tm-legend" aria-label="범례"></div>
+      </div>
+
+    </header>
+    <main class="tm-main">
+      <div id="tmChart" class="tm-chart">
+        <svg id="tmSvg" role="img" aria-label="Adobe 파일 분포 트리맵"></svg>
+      </div>
+      <p id="tmStatus" class="tm-status" role="status"></p>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+    <script src="./treemap.js?v=ghpages4"></script>
   </body>
 </html>

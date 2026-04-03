@@ -1,0 +1,403 @@
+{
+  "title": "MY ADOBE FILE DISTRIBUTION",
+  "scanPath": "/Users/kimminjin/Desktop",
+  "scanPathDisplay": "/Users/kimminjin/Desktop",
+  "source": "json",
+  "legend": [
+    {
+      "extension": ".ai",
+      "label": "Illustrator (.ai)",
+      "color": "#FF9A00",
+      "active": true
+    },
+    {
+      "extension": ".psd",
+      "label": "Photoshop (.psd)",
+      "color": "#2E9DEF",
+      "active": true
+    },
+    {
+      "extension": ".pdf",
+      "label": "Acrobat (PDF) (.pdf)",
+      "color": "#E24E4E",
+      "active": true
+    },
+    {
+      "extension": ".indd",
+      "label": "InDesign (.indd)",
+      "color": "#FF4F90",
+      "active": true
+    },
+    {
+      "extension": ".aep",
+      "label": "After Effects (.aep)",
+      "color": "#9999F8",
+      "active": true
+    },
+    {
+      "extension": ".idml",
+      "label": "InDesign (.idml)",
+      "color": "#FF69A7",
+      "active": true
+    }
+  ],
+  "tree": {
+    "name": "root",
+    "children": [
+      {
+        "name": "Illustrator .ai",
+        "headerLeft": "Illustrator",
+        "headerRight": ".ai",
+        "color": "#FF9A00",
+        "extension": ".ai",
+        "legendLabel": "Illustrator (.ai)",
+        "totalSizeBytes": 10523600486,
+        "children": [
+          {
+            "name": "unidev cardnews templates 최종본.ai",
+            "value": 1621204992,
+            "size_human": "1.51 GB",
+            "extension": ".ai"
+          },
+          {
+            "name": "unidev cardnews templates.ai",
+            "value": 1385431552,
+            "size_human": "1.29 GB",
+            "extension": ".ai"
+          },
+          {
+            "name": "커뮤니케이션디자인2.ai",
+            "value": 1027258777,
+            "size_human": "979.57 MB",
+            "extension": ".ai"
+          },
+          {
+            "name": "무제-1.ai",
+            "value": 767460966,
+            "size_human": "731.83 MB",
+            "extension": ".ai"
+          },
+          {
+            "name": "251117 포트폴리오 사본의 사본.ai",
+            "value": 667006566,
+            "size_human": "636.14 MB",
+            "extension": ".ai"
+          },
+          {
+            "name": "박혜빈1-총2판.ai",
+            "value": 548483645,
+            "size_human": "522.98 MB",
+            "extension": ".ai"
+          },
+          {
+            "name": "보드게임판사본.ai",
+            "value": 508566528,
+            "size_human": "484.96 MB",
+            "extension": ".ai"
+          },
+          {
+            "name": "SKY.ai",
+            "value": 494637466,
+            "size_human": "471.78 MB",
+            "extension": ".ai"
+          },
+          {
+            "name": "2025년 상반기 사본 0803ai.ai",
+            "value": 493712947,
+            "size_human": "470.75 MB",
+            "extension": ".ai"
+          },
+          {
+            "name": "2026년.ai",
+            "value": 439617536,
+            "size_human": "419.23 MB",
+            "extension": ".ai"
+          }
+        ]
+      },
+      {
+        "name": "Photoshop .psd",
+        "headerLeft": "Photoshop",
+        "headerRight": ".psd",
+        "color": "#2E9DEF",
+        "extension": ".psd",
+        "legendLabel": "Photoshop (.psd)",
+        "totalSizeBytes": 2448640819,
+        "children": [
+          {
+            "name": "horizontal-brochure-mockup.psd",
+            "value": 540330393,
+            "size_human": "515.27 MB",
+            "extension": ".psd"
+          },
+          {
+            "name": "01 Free A3 Wall Poster Mockup.psd",
+            "value": 349243727,
+            "size_human": "332.93 MB",
+            "extension": ".psd"
+          },
+          {
+            "name": "03 Free A3 Wall Poster Mockup.psd",
+            "value": 327868006,
+            "size_human": "312.68 MB",
+            "extension": ".psd"
+          },
+          {
+            "name": "02 Free A3 Wall Poster Mockup.psd",
+            "value": 322697011,
+            "size_human": "307.77 MB",
+            "extension": ".psd"
+          },
+          {
+            "name": "A4 Landscape Brochure Mockup.psd",
+            "value": 292802765,
+            "size_human": "279.29 MB",
+            "extension": ".psd"
+          },
+          {
+            "name": "Screen (3).psd",
+            "value": 241216717,
+            "size_human": "230.05 MB",
+            "extension": ".psd"
+          },
+          {
+            "name": "Image0001.psd",
+            "value": 150565683,
+            "size_human": "143.58 MB",
+            "extension": ".psd"
+          },
+          {
+            "name": "Free_A5_Flyer_Mockup_4.psd",
+            "value": 136740044,
+            "size_human": "130.39 MB",
+            "extension": ".psd"
+          },
+          {
+            "name": "Free_Business_Card_Mockup_1.psd",
+            "value": 124614656,
+            "size_human": "118.87 MB",
+            "extension": ".psd"
+          },
+          {
+            "name": "스티커투명화편집.psd",
+            "value": 113289216,
+            "size_human": "108.07 MB",
+            "extension": ".psd"
+          }
+        ]
+      },
+      {
+        "name": "Acrobat (PDF) .pdf",
+        "headerLeft": "Acrobat (PDF)",
+        "headerRight": ".pdf",
+        "color": "#E24E4E",
+        "extension": ".pdf",
+        "legendLabel": "Acrobat (PDF) (.pdf)",
+        "totalSizeBytes": 1771569152,
+        "children": [
+          {
+            "name": "2022152005_김민진_포트폴리오.pdf",
+            "value": 423984742,
+            "size_human": "404.20 MB",
+            "extension": ".pdf"
+          },
+          {
+            "name": "인터랙션융합디자인1_Final_2022152005_김민진.pdf",
+            "value": 138769203,
+            "size_human": "132.33 MB",
+            "extension": ".pdf"
+          },
+          {
+            "name": "[커뮤니케이션디자인]2022152005 김민진_소책자 발표.pdf",
+            "value": 113253662,
+            "size_human": "108.01 MB",
+            "extension": ".pdf"
+          },
+          {
+            "name": "김민진 포트폴리오.pdf",
+            "value": 107006361,
+            "size_human": "102.05 MB",
+            "extension": ".pdf"
+          },
+          {
+            "name": "(인쇄용)색상수정찐최종_포스터_2024 동아리거리제.pdf",
+            "value": 102858137,
+            "size_human": "98.08 MB",
+            "extension": ".pdf"
+          },
+          {
+            "name": "g.pdf",
+            "value": 102858137,
+            "size_human": "98.08 MB",
+            "extension": ".pdf"
+          },
+          {
+            "name": "(인쇄용)색상수정최종_포스터_2024 동아리거리제.pdf",
+            "value": 98381414,
+            "size_human": "93.82 MB",
+            "extension": ".pdf"
+          },
+          {
+            "name": "1.pdf",
+            "value": 97242726,
+            "size_human": "92.76 MB",
+            "extension": ".pdf"
+          },
+          {
+            "name": "김민진_포트폴리오.pdf",
+            "value": 80676044,
+            "size_human": "76.92 MB",
+            "extension": ".pdf"
+          },
+          {
+            "name": "2022152005_김민진_week1.pdf",
+            "value": 78205747,
+            "size_human": "74.58 MB",
+            "extension": ".pdf"
+          }
+        ]
+      },
+      {
+        "name": "InDesign .indd",
+        "headerLeft": "InDesign",
+        "headerRight": ".indd",
+        "color": "#FF4F90",
+        "extension": ".indd",
+        "legendLabel": "InDesign (.indd)",
+        "totalSizeBytes": 38797312,
+        "children": [
+          {
+            "name": "Convergence Design_22C2100Shoppingmall_240927.indd",
+            "value": 11563622,
+            "size_human": "11.03 MB",
+            "extension": ".indd"
+          },
+          {
+            "name": "Convergence Design_22C2100Shoppingmall_240927.indd",
+            "value": 11248189,
+            "size_human": "10.73 MB",
+            "extension": ".indd"
+          },
+          {
+            "name": "김민진_중철제본_세로_1장.indd",
+            "value": 4853145,
+            "size_human": "4.63 MB",
+            "extension": ".indd"
+          },
+          {
+            "name": "김민진_가로_1장_중철제본.indd",
+            "value": 4517683,
+            "size_human": "4.31 MB",
+            "extension": ".indd"
+          },
+          {
+            "name": "소책자.indd",
+            "value": 3503923,
+            "size_human": "3.34 MB",
+            "extension": ".indd"
+          },
+          {
+            "name": "에디토리얼-명함디자인.indd",
+            "value": 2558771,
+            "size_human": "2.44 MB",
+            "extension": ".indd"
+          },
+          {
+            "name": "에디토리얼디자인두쪽맞춤.indd",
+            "value": 1499750,
+            "size_human": "1.43 MB",
+            "extension": ".indd"
+          }
+        ]
+      },
+      {
+        "name": "After Effects .aep",
+        "headerLeft": "After Effects",
+        "headerRight": ".aep",
+        "color": "#9999F8",
+        "extension": ".aep",
+        "legendLabel": "After Effects (.aep)",
+        "totalSizeBytes": 30408704,
+        "children": [
+          {
+            "name": "커뮤니케이션디자인2.aep",
+            "value": 4815462,
+            "size_human": "4.59 MB",
+            "extension": ".aep"
+          },
+          {
+            "name": "커뮤니케이션디자인2 복사본.aep",
+            "value": 2548236,
+            "size_human": "2.43 MB",
+            "extension": ".aep"
+          },
+          {
+            "name": "커뮤니케이션디자인2 자동 저장 1.aep",
+            "value": 1048576,
+            "size_human": "약 1 MB",
+            "extension": ".aep"
+          },
+          {
+            "name": "커뮤니케이션디자인2 자동 저장 2.aep",
+            "value": 1048576,
+            "size_human": "약 1 MB",
+            "extension": ".aep"
+          },
+          {
+            "name": "커뮤니케이션디자인2 자동 저장 3.aep",
+            "value": 1048576,
+            "size_human": "약 1 MB",
+            "extension": ".aep"
+          },
+          {
+            "name": "프리젠테이션포폴.aep",
+            "value": 501186,
+            "size_human": "489.44 KB",
+            "extension": ".aep"
+          },
+          {
+            "name": "프리젠테이션포폴 자동 저장 1.aep",
+            "value": 409600,
+            "size_human": "약 400 KB",
+            "extension": ".aep"
+          },
+          {
+            "name": "프리젠테이션포폴 자동 저장 2.aep",
+            "value": 409600,
+            "size_human": "약 400 KB",
+            "extension": ".aep"
+          },
+          {
+            "name": "LG전시_Mockup_copy 22.x.aep",
+            "value": 386713,
+            "size_human": "377.65 KB",
+            "extension": ".aep"
+          },
+          {
+            "name": "tmpAEtoAMEProject-Main.aep",
+            "value": 307200,
+            "size_human": "약 300 KB",
+            "extension": ".aep"
+          }
+        ]
+      },
+      {
+        "name": "InDesign .idml",
+        "headerLeft": "InDesign",
+        "headerRight": ".idml",
+        "color": "#FF69A7",
+        "extension": ".idml",
+        "legendLabel": "InDesign (.idml)",
+        "totalSizeBytes": 3806331,
+        "children": [
+          {
+            "name": "Convergence Design_22C2100Shoppingmall_240927.idml",
+            "value": 3806331,
+            "size_human": "3.63 MB",
+            "extension": ".idml"
+          }
+        ]
+      }
+    ]
+  }
+}

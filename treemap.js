@@ -722,35 +722,17 @@ function renderTreemap(data) {
   });
 
   setStatus(
-    `데이터: ${
-      data.source === "db"
-        ? "PostgreSQL"
-        : data.source === "static"
-          ? "정적 treemap-data.json"
-          : "JSON 파일"
+    `데이터: ${data.source === "db"
+      ? "PostgreSQL"
+      : data.source === "static"
+        ? "정적 treemap-data.json"
+        : "JSON 파일"
     } · 항목 ${cats.length}개 범주`,
     false
   );
 }
 
 async function fetchTreemapPayload() {
-  const tryApiFirst =
-    location.hostname !== "github.io" && location.protocol !== "file:";
-  if (tryApiFirst) {
-    const apiUrl = new URL("/api/treemap-data", window.location.origin).href;
-    try {
-      const r = await fetch(`${apiUrl}?_=${Date.now()}`, {
-        cache: "no-store",
-        headers: { Accept: "application/json" },
-      });
-      if (r.ok) {
-        const data = await r.json();
-        if (!data.error) return data;
-      }
-    } catch {
-      /* 네트워크 등 */
-    }
-  }
   const staticUrl = new URL("treemap-data.json", window.location.href).href;
   const r2 = await fetch(`${staticUrl}?_=${Date.now()}`, {
     cache: "no-store",
@@ -758,7 +740,7 @@ async function fetchTreemapPayload() {
   });
   if (!r2.ok) {
     throw new Error(
-      "데이터를 불러올 수 없습니다. 로컬에서는 yarn start 후 사용하거나, GitHub Pages에는 public/treemap-data.json을 두세요."
+      "데이터를 불러올 수 없습니다. 로컬 환경을 테스트 중이라면 VSCode의 Live Server처럼 로컬 서버를 통해 열어주세요 (보안 정책 상 file:// 에서는 JSON을 바로 읽을 수 없습니다)."
     );
   }
   const data = await r2.json();
